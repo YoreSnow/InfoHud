@@ -1,0 +1,33 @@
+# 构建产物
+/build/
+/tests/_bin/
+*.dll
+*.exe
+*.pdb
+*.mdb
+
+# 游戏程序集 / 本地引用（版权属于游戏，不进仓库）
+/refs/Managed/
+/tools/csc/
+/tools/winmd/
+
+# 运行时用户数据
+Font/
+Avatar/
+HrRecords/
+Presets/
+Settings.xml
+Attempts.xml
+tuf_cache.json
+lyrics_offsets.json
+live_session.txt
+hrbridge.log
+*.cache
+
+# IDE / 系统
+.vs/
+.idea/
+*.user
+*.suo
+Thumbs.db
+desktop.ini
