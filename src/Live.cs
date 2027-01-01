@@ -4417,16 +4417,16 @@ namespace InfoHud
             GUILayout.Label(Main.Tr("Login (SESSDATA)", "登录（SESSDATA）") + ": " + SessionMask, Main.UiLabel);
             bool beforeIncognito = S.Incognito;
             S.Incognito = GUILayout.Toggle(S.Incognito, " " + Main.Tr(
-                "Incognito (anonymous connection, SESSDATA is not used)",
-                "真正隐身（不走登录，不使用 SESSDATA）"), Main.UiToggle);
+                "Incognito mode",
+                "隐身模式"), Main.UiToggle);
             if (S.Incognito != beforeIncognito)
             {
                 TouchRestart();
             }
             GUILayout.Label(Main.Tr(
-                "Incognito uses only an anonymous connection: saved SESSDATA is neither read nor sent, "
+                "Incognito mode uses only an anonymous connection: saved SESSDATA is neither read nor sent, "
                 + "so nicknames are masked and avatars are unavailable.",
-                "真正隐身只建立匿名弹幕连接：不读取也不发送已保存的 SESSDATA，昵称由 B 站打码、没有头像。"), Main.UiLabel);
+                "隐身模式只建立匿名弹幕连接：不读取也不发送已保存的 SESSDATA，昵称由 B 站打码、没有头像。"), Main.UiLabel);
             Main.BeginUiRow();
             if (Main.UiRowButton(Main.Tr("Open live_session.txt", "打开 live_session.txt"), 170f))
             {
@@ -4623,8 +4623,8 @@ namespace InfoHud
         internal static void DrawRecordSettings()
         {
             S.RecordDanmaku = GUILayout.Toggle(S.RecordDanmaku, " " + Main.Tr(
-                "Record danmaku into the .hrplay file (replays with the heart-rate replay)",
-                "把弹幕一并录进 .hrplay（跟着心率回放一起重放）"), Main.UiToggle);
+                "Record danmaku into the .hrplay file",
+                "把弹幕一并录进 .hrplay"), Main.UiToggle);
             GUILayout.Label(Main.Tr("Recorded this session: ", "本次已录：") + RecordCount
                             + Main.Tr("   Replay data: ", "   回放数据：") + ReplayCount, Main.UiLabel);
         }

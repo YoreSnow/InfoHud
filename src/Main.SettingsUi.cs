@@ -1372,8 +1372,8 @@ namespace InfoHud
             bool boxes = ReplayBoxesShown;
             bool oldEnabled = GUI.enabled;
             Conf.Replay.Enabled = GUILayout.Toggle(Conf.Replay.Enabled, " " + Tr(
-                "Enable replay feature (master switch: when off, nothing is recorded or saved)",
-                "回放功能总开关（关闭后不录制、不保存回放文件）"), _uiToggle);
+                "Enable replay feature",
+                "回放功能总开关"), _uiToggle);
             if (!Conf.Replay.Enabled)
             {
                 GUILayout.Label(Tr("Replay feature is off; nothing is recorded or saved.",

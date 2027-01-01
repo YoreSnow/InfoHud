@@ -339,8 +339,8 @@ namespace InfoHud
             if (s == "connected") return Main.Tr("connected", "已连接");
             if (s == "connecting") return Main.Tr("connecting…", "正在连接…");
             if (s == "waiting for broadcast")
-                return Main.Tr("waiting for the band's heart-rate broadcast — turn it on and it connects by itself (no re-scan needed)",
-                    "等待手环的心率广播：打开广播后会自动连上（不用再扫描）");
+                return Main.Tr("waiting for the band's heart-rate broadcast — turn it on and it connects by itself",
+                    "等待手环的心率广播：打开广播后会自动连上");
             if (s == "closed") return Main.Tr("link dropped, reconnecting…", "连接断了，正在自动重连…");
             if (s == "no device") return Main.Tr("no device picked yet", "还没选设备");
             if (s == "disconnected") return Main.Tr("disconnected", "已断开");
@@ -1530,8 +1530,7 @@ namespace InfoHud
             Main.UiRowLabel(Main.Tr("save hotkey", "保存快捷键"), 60f);
             Main.EndUiRow();
             S.AutoSaveOnClear = GUILayout.Toggle(S.AutoSaveOnClear, " " + Main.Tr("Auto save on clear", "通关自动保存"), Main.UiToggle);
-            S.AutoSaveOnDeath = GUILayout.Toggle(S.AutoSaveOnDeath, " " + Main.Tr("Auto save on death (wherever you die)", "死亡自动保存（死在哪都存）"), Main.UiToggle);
-            GUILayout.Label(Main.Tr("Death always saves, no matter how far you got. Clearing and leaving a level mid-attempt are saved too.", "死亡一律保存，不看打到多少进度；通关和中途退出关卡也各存一份。"), Main.UiLabel);
+            S.AutoSaveOnDeath = GUILayout.Toggle(S.AutoSaveOnDeath, " " + Main.Tr("Auto save on death", "死亡自动保存"), Main.UiToggle);
             GUILayout.Label(Main.Tr("Recorded samples: ", "当前记录采样：") + _recT.Count, Main.UiLabel);
             if (!string.IsNullOrEmpty(_lastResultText) && Time.realtimeSinceStartup - _lastResultTime < 6f)
             {

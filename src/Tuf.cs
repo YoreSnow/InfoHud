@@ -1000,7 +1000,7 @@ namespace InfoHud
             GUILayout.Label(Main.Tr("Cache days", "缓存天数") + ": " + s.CacheDays, Main.UiLabel);
             s.CacheDays = Mathf.RoundToInt(GUILayout.HorizontalSlider(s.CacheDays, 1f, 60f));
             GUILayout.Label(Main.Tr("When holds are off, the score is multiplied by 0.95.", "长按关闭时，分数将自动乘以 0.95。"), Main.UiLabel);
-            s.IgnoreScoreConditions = GUILayout.Toggle(s.IgnoreScoreConditions, " " + Main.Tr("Compute PP even if not Strict / NoFail death (show number instead of x)", "非严判 / 不死死亡时也计算 PP（显示数字而不是 ×）"), Main.UiToggle);
+            s.IgnoreScoreConditions = GUILayout.Toggle(s.IgnoreScoreConditions, " " + Main.Tr("Compute PP even if not Strict / NoFail death", "非严判 / 不死死亡时也计算 PP"), Main.UiToggle);
             s.ShowXacc = GUILayout.Toggle(s.ShowXacc, " " + Main.Tr("Show current XACC in PP line", "在 PP 行显示当前 XACC"), Main.UiToggle);
             s.ShowVersionHint = GUILayout.Toggle(s.ShowVersionHint, " " + Main.Tr("Show a Multi-version hint line when this chart has several TUF versions", "显示「多版本」提示行（这张谱在 TUF 上有多个版本时）"), Main.UiToggle);
             s.InLevelPicker = GUILayout.Toggle(s.InLevelPicker, " " + Main.Tr("Also list the versions inside the box so you can switch without leaving the level", "同时在信息框里列出各版本，可以直接在谱面里切换"), Main.UiToggle);
