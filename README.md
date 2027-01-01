@@ -1,6 +1,6 @@
 # InfoHud φ1.0.1
 
-这是一个冰与火之舞（A Dance of Fire and Ice）的以方框风格为主的信息显示类 Mod，也包含TUF信息查询，心率显示，歌词显示等功能。需要 UMM 0.27.0 及以上，理论上只支持3.4.0，下面将对功能简单介绍。
+这是一个冰与火之舞（A Dance of Fire and Ice）的以方框风格为主的信息显示类 Mod，也包含TUF信息查询，心率显示，歌词显示等功能。需要 UMM 0.27.0 及以上，不支持 ADOFAI 3.4.0 以前的版本；3.4.0 与 3.4.2 已验证可用，下面将对功能简单介绍。
 
 <p align="center">
   <img src="assets/showcase.png" width="100%" alt="InfoHud 实机 HUD 展示">
